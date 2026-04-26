@@ -34,7 +34,8 @@
 ## 📊 Áreas de interesse
 
 - Desenvolvimento de software multiplataforma
-- Inteligência artificial aplicada ao agronegócio
+- Automação de processos
+- Inteligência artificial aplicada
 - Gestão de projetos com foco em eficiência operacional
 
 ---
